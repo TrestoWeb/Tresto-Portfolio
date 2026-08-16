@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Tresto Web | Website Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f1115;
+      color: white;
+    }
+
+    header {
+      padding: 22px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #252a33;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 800;
+    }
+
+    .logo span {
+      color: #6c63ff;
+    }
+
+    .hero {
+      min-height: 70vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero-content {
+      max-width: 800px;
+    }
+
+    .hero h1 {
+      font-size: clamp(45px, 8vw, 80px);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: #6c63ff;
+    }
+
+    .hero p {
+      color: #aeb4c0;
+      font-size: 19px;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #6c63ff;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 80px 7%;
+    }
+
+    .title {
+      text-align: center;
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #9da4b0;
+      margin-bottom: 45px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .project {
+      background: #181b22;
+      border: 1px solid #292e38;
+      border-radius: 18px;
+      padding: 30px;
+      transition: 0.3s;
+    }
+
+    .project:hover {
+      transform: translateY(-8px);
+      border-color: #6c63ff;
+    }
+
+    .emoji {
+      font-size: 50px;
+      margin-bottom: 20px;
+    }
+
+    .project h3 {
+      font-size: 25px;
+      margin-bottom: 12px;
+    }
+
+    .project p {
+      color: #aeb4c0;
+      line-height: 1.6;
+      margin-bottom: 22px;
+    }
+
+    .about {
+      background: #181b22;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 750px;
+      margin: auto;
+      color: #b7bdc7;
+      line-height: 1.8;
+      font-size: 18px;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      color: #b7bdc7;
+      margin: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #777;
+      border-top: 1px solid #252a33;
+    }
+
+    @media (max-width: 800px) {
+      .projects {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      Tresto<span>Web</span>
+    </div>
+  </header>
+
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>
+        Websites That<br>
+        <span>Make Businesses Stand Out.</span>
+      </h1>
+
+      <p>
+        Welcome to Tresto Web — a collection of modern,
+        responsive website projects built for different types
+        of businesses.
+      </p>
+
+      <a href="#projects" class="button">
+        View My Work
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <section id="projects">
+
+    <h2 class="title">My Projects</h2>
+
+    <p class="subtitle">
+      Explore some of my website designs.
+    </p>
+
+    <div class="projects">
+
+      <div class="project">
+
+        <div class="emoji">🍕</div>
+
+        <h3>Luna Pizza</h3>
+
+        <p>
+          A modern restaurant website with a menu,
+          reviews, contact section and online ordering button.
+        </p>
+
+        <a
+          href="https://trestoweb.github.io/Luna-Pizza/"
+          target="_blank"
+          class="button">
+          View Website
+        </a>
+
+      </div>
+
+
+      <div class="project">
+
+        <div class="emoji">💈</div>
+
+        <h3>Tresto Cuts</h3>
+
+        <p>
+          A stylish barber shop website featuring services,
+          prices, reviews, opening hours and booking.
+        </p>
+
+        <a
+          href="https://trestoweb.github.io/tresto-cuts/"
+          target="_blank"
+          class="button">
+          View Website
+        </a>
+
+      </div>
+
+
+      <div class="project">
+
+        <div class="emoji">🏨</div>
+
+        <h3>Tresto Haven</h3>
+
+        <p>
+          A boutique hotel website with rooms,
+          amenities, reviews, location and booking.
+        </p>
+
+        <a
+          href="https://trestoweb.github.io/tresto-haven/"
+          target="_blank"
+          class="button">
+          View Website
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <section class="about">
+
+    <h2 class="title">About Tresto Web</h2>
+
+    <p>
+      I create clean, modern and mobile-friendly websites
+      designed to help small businesses present themselves
+      professionally online.
+    </p>
+
+  </section>
+
+
+  <section class="contact">
+
+    <h2 class="title">Let's Work Together</h2>
+
+    <p>
+      Have a business that needs a website?
+    </p>
+
+    <p>
+      📧 Contact Tresto Web
+    </p>
+
+  </section>
+
+
+  <footer>
+    © 2026 Tresto Web. Portfolio website.
+  </footer>
+
+</body>
+</html>
